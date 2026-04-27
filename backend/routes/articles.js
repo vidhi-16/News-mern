@@ -7,7 +7,6 @@ router.post("/save", async (req, res) => {
   try {
     const { title, description, url, urlToImage, userId } = req.body;
 
-    // 🔍 Check if already saved
     const existingArticle = await Article.findOne({
       url: url,
       userId: userId,

@@ -43,7 +43,7 @@ The application integrates a news API to fetch the latest headlines and provides
 
 ---
 
-## 🧱 System Architecture
+## System Architecture
 
 Frontend (React) → Backend (Node/Express) → MongoDB
 ↓
@@ -94,7 +94,7 @@ npm start
 
 ---
 
-## 🔑 API Endpoints
+## API Endpoints
 
 ### Authentication
 
@@ -113,7 +113,7 @@ npm start
 
 ---
 
-##  Screenshots
+##  Frontend
 
 * Login Page
 ![Login Page](screenshots/updated-login.png)
@@ -132,6 +132,32 @@ npm start
 ![Delete story Stories](screenshots/saved-stories.png)
 
 ---
+##  Backend
+
+The backend is built using Node.js and Express.js. It handles user authentication, API requests, and communication with the database.
+
+Key functionalities:
+- User signup and login
+- Fetching news from external API
+- Saving and retrieving articles
+- Deleting saved articles
+
+## Database
+
+MongoDB is used as the database to store user information and saved articles.
+
+Each user information includes:
+- email id
+- hashed password
+
+Each article includes:
+- title
+- description
+- url
+- image (urlToImage)
+- userId
+
+Duplicate articles are prevented using a unique index on (url, userId).
 
 ## Challenges Faced
 
@@ -141,7 +167,7 @@ npm start
 
 ---
 
-## ✅ Solutions
+## Solutions
 
 * Used `.env` for secure configuration
 * Implemented unique index to prevent duplicates
@@ -149,30 +175,28 @@ npm start
 
 ---
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
-* 🔍 Search functionality
-* 🏷️ Category filters (Sports, Tech, etc.)
-* 🌙 Dark mode
-* ☁️ Deployment (Render / Vercel)
-* 🔔 Real-time updates
+* Search functionality
+* Category filters (Sports, Tech, etc.)
+* Real-time updates
 
 ---
 
-## 📚 Conclusion
+##  Conclusion
 
 This project demonstrates a full-stack MERN application with API integration, user authentication, and database operations. It provides a simple and efficient way for users to stay updated with current news while managing their own saved content.
 
 ---
 
-## 👤 Author
+## Author
 
 Vidhi Patel
 
 ---
 
-## 🔗 GitHub Repository
+## GitHub Repository
 
-(Add your repo link here)
+https://github.com/vidhi-16/News-mern.git
 
 ---

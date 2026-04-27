@@ -7,7 +7,6 @@ import "./App.css";
 function App() {
   const [showSignup, setShowSignup] = useState(false);
 
-  // check if token exists
   const token = localStorage.getItem("token");
 
   if (token) {
